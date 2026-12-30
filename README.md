@@ -1,14 +1,9 @@
-# Hi, I'm Vikas 👋
-
-Data Science & AI student building **local-first ML pipelines**, **reproducible statistical workflows**, and **automation tools for creators**.
-
-- 🧠 Focus: Applied AI, statistical modeling, AI ethics/governance, and edge/local LLM workflows
-- 🛠️ Currently building: Short-form video clipping & editing automation
-- 💻 Daily stack: R (dependency-free Base R), Python, Ollama / GGUF local models, Git
-
 ## About Me
 
 Data Science & AI student focused on **applied machine learning**, **local-first LLM workflows**, and **automated creator tooling** — building self-contained, reproducible systems that run reliably on consumer hardware.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikasvarmamudunuru/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikasvarmanew@gmail.com)
 
 - 📊 **Airbnb Rental Analytics** — Large-scale regression and listing-success modeling in pure Base R (88,436 listings, 1.5M+ reviews)
 - 🎬 **Video Clipping Automation** — Building a short-form editing pipeline as part of a startup to help creators repurpose long-form video
@@ -52,3 +47,9 @@ Data Science & AI student focused on **applied machine learning**, **local-first
 
 ## How I Work
 I prioritize **dependency-free, reproducible code**—clean documentation, transparent trade-offs, and local-first setups that don't rely on heavy external stacks.
+
+---
+
+## Connect
+- **LinkedIn:** [linkedin.com/in/vikasvarmamudunuru](https://www.linkedin.com/in/vikasvarmamudunuru/)
+- **Email:** [vikasvarmanew@gmail.com](mailto:vikasvarmanew@gmail.com)
