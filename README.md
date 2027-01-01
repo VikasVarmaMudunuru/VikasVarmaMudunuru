@@ -4,6 +4,8 @@ Data Science & AI student focused on **applied machine learning**, **local-first
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikasvarmamudunuru/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikasvarmanew@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vikasvarmamudunuru/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/vikasvarma619)
 
 - 📊 **Airbnb Rental Analytics** — Large-scale regression and listing-success modeling in pure Base R (88,436 listings, 1.5M+ reviews)
 - 🎬 **Video Clipping Automation** — Building a short-form editing pipeline as part of a startup to help creators repurpose long-form video
